@@ -34,12 +34,19 @@ Continue playing to improve your speed and accuracy!
 
 📂 Project Structure
 LCM-Game/
+
 ├─ public/
+
 ├─ src/
+
 │  ├─ components/    # React components
+
 │  ├─ App.js         # Main app file
+
 │  ├─ index.js       # Entry point
+
 ├─ package.json      # Project dependencies & scripts
+
 └─ README.md         # Project documentation
 
 [Play LCM Game Online](http://localhost:5173/)
